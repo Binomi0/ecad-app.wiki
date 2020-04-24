@@ -77,8 +77,6 @@ GET /api/titulo/:id
   "fechaInicio": "2020-01-22T13:09:56.000Z",
   "fechaFin": "2020-04-22T13:09:56.000Z",
   "formacion": "formacion",
-  "createdAt": "2020-04-22T17:48:28.902Z",
-  "updatedAt": "2020-04-22T17:48:28.902Z"
 }
 ```
 
